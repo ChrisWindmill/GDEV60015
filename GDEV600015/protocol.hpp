@@ -4,7 +4,8 @@
 #include <string>
 #include <vector>
 
-enum Opcode : uint8_t {
+enum Opcode : uint8_t 
+{
     // Client -> Server (0x01 - 0x7F)
     OP_JOIN_REQ       = 0x01, // [str charName][str transferTicket]
     OP_INPUT_CMD      = 0x02, // [u32 seq][f32 dx][f32 dy][u8 dashPressed]
@@ -18,7 +19,8 @@ enum Opcode : uint8_t {
     OP_REJECTED       = 0x84  // [str reason]
 };
 
-struct Frame {
+struct Frame 
+{
     uint8_t opcode = 0;
     std::vector<uint8_t> body;
 };
