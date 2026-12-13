@@ -1,0 +1,62 @@
+# Visual Studio IDE & User-Specific Files
+.vs/
+*.user
+*.suo
+*.sln.docstates
+*.slnx.user
+*.opensdf
+*.sdf
+*.cachefile
+*.VC.db
+*.VC.opendb
+
+# C++ / MSBuild Build Outputs (Root & Project Subfolders)
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+ARM/
+ARM64/
+[Bb]uild/
+[Bb]uild[Ll]og.*
+*.obj
+*.tlog
+*.log
+*.pdb
+*.ilk
+*.exp
+*.idb
+*.ipch
+*.pch
+*.lastbuildstate
+*.unsuccessfulbuild
+
+# Keep vendored third-party headers/libs in GDEV600015/lib/ tracked!
+!GDEV600015/lib/*.lib
+!GDEV600015/lib/*.dll
+!GDEV600015/lib/*.pdb
+
+# C# / .NET Build & Runtime Artifacts
+[Bb]in/
+[Oo]bj/
+*.dll
+*.exe
+*.nupkg
+*.snupkg
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# Re-include vendored SDL3 binaries inside GDEV600015/lib/
+!GDEV600015/lib/SDL3.dll
+!GDEV600015/lib/SDL3.lib
+
+# Telemetry & Runtime Logs (from LOG_TO_DISK)
+telemetry-*.log
+*.log
+
+# OS & Temp Files
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak

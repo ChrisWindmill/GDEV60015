@@ -1,0 +1,9 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="GatewayServer/GatewayServer.csproj" />
+  <Project Path="GDEV600015/GDEV600015.vcxproj" Id="ceb67869-9999-440f-b587-1b8aff6c5f73" />
+</Solution>
